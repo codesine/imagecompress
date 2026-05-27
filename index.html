@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Image Compressor Online Free | JPG PNG WebP AVIF Optimizer</title>
+  <meta name="description" content="Enterprise-level browser image compressor for JPG, PNG, WebP, AVIF, GIF and more. Bulk compress images fast with privacy-first local processing." />
+  <meta name="keywords" content="image compressor, compress jpg, compress png, webp compressor, image optimizer, reduce image size, bulk image compression" />
+  <link rel="canonical" href="https://imagecompressor.github.io/" />
+  <meta property="og:title" content="Image Compressor Online Free" />
+  <meta property="og:description" content="Fast advanced image compression tool for JPG, PNG, WebP, AVIF and more." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://imagecompressor.github.io/" />
+  <meta name="theme-color" content="#111827" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { ink:'#070A12', panel:'#0D1222', neon:'#7C3AED', cyan:'#22D3EE' }}}}
+  </script>
+  <style>
+    body{background:radial-gradient(circle at 20% 10%,rgba(124,58,237,.35),transparent 30rem),radial-gradient(circle at 90% 5%,rgba(34,211,238,.22),transparent 26rem),#070A12}.glass{background:rgba(13,18,34,.78);backdrop-filter:blur(18px)}.drop{border:1px dashed rgba(255,255,255,.24)}.drop.drag{border-color:#22D3EE;background:rgba(34,211,238,.08)}
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Image Compressor","url":"https://imagecompressor.github.io/","applicationCategory":"MultimediaApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+  </script>
+</head>
+<body class="min-h-screen text-white antialiased">
+  <header class="mx-auto max-w-7xl px-4 py-6 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-3 font-bold text-xl"><span class="grid h-10 w-10 place-items-center rounded-2xl bg-gradient-to-br from-neon to-cyan">IC</span>Image Compressor</a>
+    <nav class="hidden md:flex gap-6 text-sm text-slate-300"><a href="#tool">Tool</a><a href="#features">Features</a><a href="#faq">FAQ</a></nav>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-4 pb-16">
+    <section class="grid gap-8 py-10 lg:grid-cols-[1fr_.85fr] lg:items-center">
+      <div>
+        <p class="mb-4 inline-flex rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-cyan-200">Privacy-first • Bulk • Fast • GitHub Pages ready</p>
+        <h1 class="max-w-4xl text-4xl font-black tracking-tight sm:text-6xl">Compress Images Online Without Losing Quality</h1>
+        <p class="mt-5 max-w-2xl text-lg text-slate-300">Advanced browser-based compressor for JPG, PNG, WebP, AVIF, GIF, BMP and TIFF inputs. Process images locally, resize, convert format, control quality, and download optimized files.</p>
+        <div class="mt-8 flex flex-wrap gap-3"><a href="#tool" class="rounded-2xl bg-gradient-to-r from-neon to-cyan px-6 py-3 font-semibold text-white shadow-lg shadow-purple-950/40">Start Compressing</a><a href="#seo" class="rounded-2xl border border-white/10 bg-white/5 px-6 py-3 font-semibold">SEO Pages Included</a></div>
+      </div>
+      <div class="glass rounded-[2rem] border border-white/10 p-6 shadow-2xl">
+        <div class="grid grid-cols-2 gap-4 text-center">
+          <div class="rounded-3xl bg-white/5 p-5"><div class="text-3xl font-black" id="totalFiles">0</div><div class="text-slate-400">Files</div></div>
+          <div class="rounded-3xl bg-white/5 p-5"><div class="text-3xl font-black" id="savedPercent">0%</div><div class="text-slate-400">Saved</div></div>
+          <div class="rounded-3xl bg-white/5 p-5"><div class="text-3xl font-black">Local</div><div class="text-slate-400">Processing</div></div>
+          <div class="rounded-3xl bg-white/5 p-5"><div class="text-3xl font-black">Bulk</div><div class="text-slate-400">Downloads</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tool" class="glass rounded-[2rem] border border-white/10 p-5 sm:p-8">
+      <div class="mb-6 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+        <div><h2 class="text-3xl font-bold">Advanced Image Compression Tool</h2><p class="mt-2 text-slate-400">Drop images, choose output settings, then download one file or all as ZIP.</p></div>
+        <button id="downloadZip" class="rounded-2xl bg-white px-5 py-3 font-bold text-ink disabled:opacity-40" disabled>Download All ZIP</button>
+      </div>
+
+      <div id="dropZone" class="drop rounded-[2rem] p-8 text-center transition">
+        <input id="fileInput" type="file" accept="image/*,.tif,.tiff" multiple class="hidden" />
+        <button id="pickFiles" class="rounded-2xl bg-gradient-to-r from-neon to-cyan px-8 py-4 text-lg font-bold">Choose Images</button>
+        <p class="mt-4 text-slate-400">or drag and drop JPG, PNG, WebP, AVIF, GIF, BMP, TIFF</p>
+      </div>
+
+      <div class="mt-6 grid gap-4 md:grid-cols-4">
+        <label class="rounded-2xl bg-white/5 p-4 text-sm">Quality <span id="qualityText" class="float-right font-bold">80%</span><input id="quality" type="range" min="10" max="100" value="80" class="mt-3 w-full"></label>
+        <label class="rounded-2xl bg-white/5 p-4 text-sm">Max Width<input id="maxWidth" type="number" placeholder="Auto" class="mt-3 w-full rounded-xl border border-white/10 bg-black/30 p-3"></label>
+        <label class="rounded-2xl bg-white/5 p-4 text-sm">Output Format<select id="format" class="mt-3 w-full rounded-xl border border-white/10 bg-black/30 p-3"><option value="image/webp">WebP</option><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="same">Same as input</option></select></label>
+        <label class="rounded-2xl bg-white/5 p-4 text-sm">Filename Suffix<input id="suffix" value="-compressed" class="mt-3 w-full rounded-xl border border-white/10 bg-black/30 p-3"></label>
+      </div>
+
+      <div class="mt-6 overflow-hidden rounded-3xl border border-white/10"><table class="w-full text-left text-sm"><thead class="bg-white/5 text-slate-300"><tr><th class="p-4">Preview</th><th class="p-4">File</th><th class="p-4">Original</th><th class="p-4">Compressed</th><th class="p-4">Saved</th><th class="p-4">Action</th></tr></thead><tbody id="results" class="divide-y divide-white/10"></tbody></table></div>
+    </section>
+
+    <section id="features" class="grid gap-4 py-14 md:grid-cols-3">
+      <article class="glass rounded-3xl border border-white/10 p-6"><h3 class="text-xl font-bold">Enterprise Level UX</h3><p class="mt-2 text-slate-400">Bulk processing, resize, format conversion, quality control and ZIP export.</p></article>
+      <article class="glass rounded-3xl border border-white/10 p-6"><h3 class="text-xl font-bold">Privacy First</h3><p class="mt-2 text-slate-400">Images are compressed inside your browser. No server upload required.</p></article>
+      <article class="glass rounded-3xl border border-white/10 p-6"><h3 class="text-xl font-bold">SEO Ready</h3><p class="mt-2 text-slate-400">Includes title, description, canonical, Open Graph and schema markup.</p></article>
+    </section>
+
+    <section id="seo" class="glass rounded-[2rem] border border-white/10 p-8"><h2 class="text-3xl font-bold">Compress JPG, PNG, WebP and More</h2><p class="mt-4 text-slate-300">Use this free image optimizer to reduce image file size for websites, social media, email, SEO and faster page speed. Smaller images improve Core Web Vitals and user experience.</p></section>
+
+    <section id="faq" class="py-14"><h2 class="mb-6 text-3xl font-bold">FAQ</h2><div class="grid gap-4 md:grid-cols-2"><details class="glass rounded-2xl border border-white/10 p-5"><summary class="font-bold">Is this image compressor free?</summary><p class="mt-3 text-slate-400">Yes, it runs in the browser and works on GitHub Pages.</p></details><details class="glass rounded-2xl border border-white/10 p-5"><summary class="font-bold">Are my images uploaded?</summary><p class="mt-3 text-slate-400">No. Compression happens locally in your browser.</p></details><details class="glass rounded-2xl border border-white/10 p-5"><summary class="font-bold">Which formats are supported?</summary><p class="mt-3 text-slate-400">Most browser-supported formats including JPG, PNG, WebP, AVIF, GIF and BMP. Animated GIF output is converted as a still image.</p></details><details class="glass rounded-2xl border border-white/10 p-5"><summary class="font-bold">Can I use it on GitHub Pages?</summary><p class="mt-3 text-slate-400">Yes. It is pure HTML, Tailwind CSS and JavaScript.</p></details></div></section>
+  </main>
+
+  <footer class="border-t border-white/10 px-4 py-8 text-center text-slate-500">© <span id="year"></span> Image Compressor. Built for GitHub Pages.</footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

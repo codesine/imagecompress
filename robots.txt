@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imagecompressor.github.io/sitemap.xml
